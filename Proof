@@ -1,0 +1,115 @@
+<!DOCTYPE html><html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kuntours Expeditions</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-800">  <!-- HEADER -->  <header class="bg-white shadow-md sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+      <h1 class="text-2xl font-bold text-emerald-600">Kuntours Expeditions</h1>
+      <nav class="hidden md:flex gap-6 font-medium">
+        <a href="#tours" class="hover:text-emerald-600">Tours</a>
+        <a href="#nosotros" class="hover:text-emerald-600">Nosotros</a>
+        <a href="#contacto" class="hover:text-emerald-600">Contacto</a>
+      </nav>
+      <a href="#reservar" class="bg-emerald-600 text-white px-4 py-2 rounded-xl font-semibold hover:bg-emerald-700">Reservar</a>
+    </div>
+  </header>  <!-- HERO -->  <section class="bg-gradient-to-r from-emerald-600 to-teal-500 text-white py-20">
+    <div class="max-w-7xl mx-auto px-6 text-center">
+      <h2 class="text-4xl md:text-5xl font-bold mb-6">Vive el Perú de forma auténtica</h2>
+      <p class="text-lg mb-8">Experiencias seguras, organizadas y sostenibles para viajeros que buscan algo más.</p>
+      <a href="#tours" class="bg-white text-emerald-600 px-6 py-3 rounded-2xl font-bold shadow-lg hover:scale-105 transition">Ver tours</a>
+    </div>
+  </section>  <!-- TOURS -->  <section id="tours" class="py-16">
+    <div class="max-w-7xl mx-auto px-6">
+      <h3 class="text-3xl font-bold mb-10 text-center">Tours Destacados</h3><div class="grid md:grid-cols-3 gap-8">
+
+    <!-- TOUR CARD -->
+    <div class="bg-white rounded-2xl shadow-lg overflow-hidden">
+      <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e" class="h-48 w-full object-cover" />
+      <div class="p-6">
+        <h4 class="text-xl font-bold mb-2">Paracas – Ica Full Day</h4>
+        <p class="text-gray-600 mb-4">Aventura, dunas y mar en una experiencia inolvidable.</p>
+        <div class="flex justify-between items-center">
+          <span class="text-emerald-600 font-bold text-lg">Desde S/105</span>
+          <button onclick="selectTour('Paracas – Ica Full Day',105)" class="bg-emerald-600 text-white px-4 py-2 rounded-xl hover:bg-emerald-700">Reservar</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- TOUR CARD -->
+    <div class="bg-white rounded-2xl shadow-lg overflow-hidden">
+      <img src="https://images.unsplash.com/photo-1549880338-65ddcdfd017b" class="h-48 w-full object-cover" />
+      <div class="p-6">
+        <h4 class="text-xl font-bold mb-2">Selva Central 3D/2N</h4>
+        <p class="text-gray-600 mb-4">Naturaleza, cultura y desconexión total.</p>
+        <div class="flex justify-between items-center">
+          <span class="text-emerald-600 font-bold text-lg">Desde S/389</span>
+          <button onclick="selectTour('Selva Central 3D/2N',389)" class="bg-emerald-600 text-white px-4 py-2 rounded-xl hover:bg-emerald-700">Reservar</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- TOUR CARD -->
+    <div class="bg-white rounded-2xl shadow-lg overflow-hidden">
+      <img src="https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1" class="h-48 w-full object-cover" />
+      <div class="p-6">
+        <h4 class="text-xl font-bold mb-2">Cusco 5D/4N</h4>
+        <p class="text-gray-600 mb-4">Historia viva y paisajes inolvidables.</p>
+        <div class="flex justify-between items-center">
+          <span class="text-emerald-600 font-bold text-lg">Desde S/620</span>
+          <button onclick="selectTour('Cusco 5D/4N',620)" class="bg-emerald-600 text-white px-4 py-2 rounded-xl hover:bg-emerald-700">Reservar</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+  </section>  <!-- RESERVA / PAGO -->  <section id="reservar" class="py-16 bg-gray-100">
+    <div class="max-w-3xl mx-auto px-6">
+      <h3 class="text-3xl font-bold mb-8 text-center">Reserva tu viaje</h3><form class="bg-white p-8 rounded-2xl shadow-lg space-y-4" onsubmit="processPayment(event)">
+    <input id="tour" class="w-full border p-3 rounded-xl" placeholder="Tour seleccionado" readonly />
+    <input id="precio" class="w-full border p-3 rounded-xl" placeholder="Precio" readonly />
+
+    <input required class="w-full border p-3 rounded-xl" placeholder="Nombre completo" />
+    <input required type="email" class="w-full border p-3 rounded-xl" placeholder="Correo electrónico" />
+    <input required class="w-full border p-3 rounded-xl" placeholder="WhatsApp" />
+    <input required type="date" class="w-full border p-3 rounded-xl" />
+    <input required type="number" min="1" value="1" class="w-full border p-3 rounded-xl" placeholder="Número de pasajeros" />
+
+    <button class="w-full bg-emerald-600 text-white py-3 rounded-xl font-bold hover:bg-emerald-700">
+      Pagar ahora
+    </button>
+
+    <p class="text-xs text-gray-500 text-center">* Demo de pago. Integrar Culqi, Mercado Pago o Niubiz.</p>
+  </form>
+</div>
+
+  </section>  <!-- NOSOTROS -->  <section id="nosotros" class="py-16">
+    <div class="max-w-5xl mx-auto px-6 text-center">
+      <h3 class="text-3xl font-bold mb-6">¿Por qué viajar con nosotros?</h3>
+      <p class="text-lg text-gray-600">
+        Ofrecemos experiencias auténticas, seguras y bien organizadas, con acompañamiento constante
+        antes, durante y después del viaje.
+      </p>
+    </div>
+  </section>  <!-- FOOTER -->  <footer id="contacto" class="bg-gray-900 text-white py-10">
+    <div class="max-w-7xl mx-auto px-6 text-center">
+      <p class="mb-2">© 2026 Kuntours Expeditions</p>
+      <p class="text-sm text-gray-400">WhatsApp: +51 999 999 999</p>
+    </div>
+  </footer>  <!-- JS -->  <script>
+    function selectTour(nombre, precio) {
+      document.getElementById('tour').value = nombre;
+      document.getElementById('precio').value = 'S/ ' + precio;
+      window.location.href = '#reservar';
+    }
+
+    function processPayment(e) {
+      e.preventDefault();
+      alert('✅ Reserva registrada. Aquí se integraría la pasarela de pago.');
+    }
+  </script></body>
+</html>
